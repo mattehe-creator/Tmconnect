@@ -1,4 +1,4 @@
-const CACHE = "appkompilatorn-v1";
+const CACHE = "appkompilatorn-v3";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
